@@ -1,7 +1,7 @@
 import express from "express";
 import { createUser, findUser, createPost, getPosts } from "./models.js";
 import { authUser } from "./auth.js";
-
+import mongoose from "mongoose";
 const router = express.Router();
 
 // REGISTER
