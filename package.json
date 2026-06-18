@@ -1,0 +1,17 @@
+{
+  "name": "blog-platform",
+  "version": "1.0.0",
+  "main": "backend/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.2"
+  },
+  "description": "- Register/Login\r - Create posts\r - Comment on posts\r - Simple REST API",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
